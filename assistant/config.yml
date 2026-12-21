@@ -1,0 +1,20 @@
+recipe: default.v1
+assistant_id: parlons_pdf_demo
+language: en
+pipeline:
+  - name: WhitespaceTokenizer
+  - name: CountVectorsFeaturizer
+  - name: CountVectorsFeaturizer
+    analyzer: char_wb
+    min_ngram: 2
+    max_ngram: 5
+  - name: DIETClassifier
+    epochs: 50
+    random_seed: 42
+    entity_recognition: false
+    constrain_similarities: true
+  - name: FallbackClassifier
+    threshold: 0.5
+policies:
+  - name: RulePolicy
+    core_fallback_action_name: utter_help

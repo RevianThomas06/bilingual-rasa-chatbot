@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Parlons · Bilingual Rasa chatbot</title>
+  <link rel="icon" href="docs/rasa-on-light.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="engine.js"></script>
+  <script defer src="view.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <header>
+    <div class="wrap">
+      <div class="brand"><img width="40" height="40" src="docs/rasa-on-light.svg" alt=""> Parlons</div>
+      <nav aria-label="Workspace"><button data-action="go" data-value="0">Conversation</button><button data-action="go" data-value="1">Dialogue trace</button><button data-action="go" data-value="2">Voice</button></nav>
+      <button id="reset" title="Restore the sample data">Reset demo</button>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1"></main>
+  <div id="notice" role="status"></div>
+  <footer class="wrap"><span>Parlons &nbsp; / &nbsp; Interactive demo</span><span>Fictional data · Changes reset on reload</span></footer>
+  <noscript>Enable JavaScript to open Parlons.</noscript>
+</body>
+</html>

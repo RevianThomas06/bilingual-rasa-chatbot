@@ -1,0 +1,60 @@
+version: '3.1'
+nlu:
+- intent: en_upload
+  examples: |
+    - How do I upload a document?
+    - Add a PDF
+    - Can I send a file?
+    - Where do I add my document?
+    - I want to upload a PDF
+    - Can I import this file?
+- intent: fr_upload
+  examples: |
+    - Comment ajouter un document ?
+    - Je veux importer mon PDF
+    - Où envoyer un fichier ?
+    - Puis-je ajouter ce fichier ?
+    - Importer un document
+    - Comment déposer un PDF ?
+- intent: en_scan
+  examples: |
+    - And a scanned page?
+    - Can I use a photo?
+    - Does it work with scans?
+    - Is OCR needed?
+    - My file is an image
+    - Can I use a scanned page?
+- intent: fr_scan
+  examples: |
+    - Et une page scannée ?
+    - Et une image ?
+    - Puis-je utiliser une photo ?
+    - Mon fichier est numérisé
+    - Les scans sont acceptés ?
+    - Faut-il faire une reconnaissance de texte ?
+- intent: en_size
+  examples: |
+    - What is the size limit?
+    - How large can it be?
+    - Is my file too big?
+    - What is the maximum size?
+    - Is ten MB ok?
+- intent: fr_size
+  examples: |
+    - Quelle taille maximale ?
+    - Mon fichier est trop gros
+    - Quelle est la taille limite ?
+    - Combien de Mo ?
+    - Quelle est la limite en Mo ?
+- intent: en_welcome
+  examples: |
+    - Hello!
+    - Hi there
+    - Good morning
+    - Hey
+- intent: fr_welcome
+  examples: |
+    - Bonjour
+    - Salut !
+    - Bonsoir
+    - Coucou

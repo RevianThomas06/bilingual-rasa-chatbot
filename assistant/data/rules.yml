@@ -1,0 +1,38 @@
+version: '3.1'
+rules:
+- rule: respond to en_upload
+  steps:
+  - intent: en_upload
+  - action: utter_en_upload
+- rule: respond to fr_upload
+  steps:
+  - intent: fr_upload
+  - action: utter_fr_upload
+- rule: respond to en_scan
+  steps:
+  - intent: en_scan
+  - action: utter_en_scan
+- rule: respond to fr_scan
+  steps:
+  - intent: fr_scan
+  - action: utter_fr_scan
+- rule: respond to en_size
+  steps:
+  - intent: en_size
+  - action: utter_en_size
+- rule: respond to fr_size
+  steps:
+  - intent: fr_size
+  - action: utter_fr_size
+- rule: respond to en_welcome
+  steps:
+  - intent: en_welcome
+  - action: utter_en_welcome
+- rule: respond to fr_welcome
+  steps:
+  - intent: fr_welcome
+  - action: utter_fr_welcome
+- rule: respond to nlu_fallback
+  steps:
+  - intent: nlu_fallback
+  - action: utter_help

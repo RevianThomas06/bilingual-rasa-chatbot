@@ -1,0 +1,30 @@
+version: '3.1'
+intents:
+- en_upload
+- fr_upload
+- en_scan
+- fr_scan
+- en_size
+- fr_size
+- en_welcome
+- fr_welcome
+- nlu_fallback
+responses:
+  utter_en_upload:
+  - text: Open Upload and choose a PDF with selectable text.
+  utter_fr_upload:
+  - text: Ouvrez la section Importer et choisissez un PDF contenant du texte sélectionnable.
+  utter_en_scan:
+  - text: A scan needs a text layer. Run text recognition first, then upload the searchable PDF.
+  utter_fr_scan:
+  - text: Pour un document scanné, utilisez d’abord la reconnaissance de texte. Importez ensuite le PDF consultable.
+  utter_en_size:
+  - text: This demo accepts a single PDF up to 10 MB.
+  utter_fr_size:
+  - text: Cette démo accepte un fichier PDF de 10 Mo maximum.
+  utter_en_welcome:
+  - text: Hello! Ask me about uploading a document.
+  utter_fr_welcome:
+  - text: Bonjour ! Posez-moi une question sur l’import de documents.
+  utter_help:
+  - text: Please ask about a PDF. Posez une question sur un PDF.
