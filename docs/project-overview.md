@@ -2,7 +2,7 @@
 
 [Open the runnable demo guide](../README.md)
 
-> This case study describes the original portfolio work. The accompanying code is a new implementation with fictional data. The images below are the original illustrative designs.
+> This project overview describes the original portfolio work. The accompanying code is a new implementation with fictional data. The images below are the original illustrative designs.
 
 **The same support question in English and French**
 

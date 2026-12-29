@@ -46,7 +46,7 @@ Run `node --test` from this directory using Node.js 18 or newer. The [tests](tes
 
 ## Portfolio gallery
 
-The preview above is captured from this implementation. The three original design examples below are described in the [full portfolio case study](docs/case-study.md).
+The preview above is captured from this implementation. The three original design examples below are described in the [full portfolio project overview](docs/project-overview.md).
 
 | Bilingual dialogue | Dialogue trace | English speech |
 | --- | --- | --- |
